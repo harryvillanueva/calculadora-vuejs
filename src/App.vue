@@ -80,6 +80,12 @@ const realizarOperacion = async (operacion) => {
       <button @click="realizarOperacion('restar')">
         Restar ➖
       </button>
+      <button @click="realizarOperacion('multiplicar')">
+        Multiplicar ✖️
+      </button>
+      <button @click="realizarOperacion('dividir')">
+        Dividir ➗
+      </button>
     </div>
 
     <div v-if="resultado !== null" class="resultado-box success">
@@ -156,5 +162,7 @@ h1 {
     font-size: 1.5em;
     color: #4CAF50;
     margin-left: 10px;
+    font-weight: bold;
 }
+
 </style>
